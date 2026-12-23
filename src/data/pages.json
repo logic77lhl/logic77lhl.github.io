@@ -1,7 +1,7 @@
 {
   "owner": "logic77lhl",
-  "generatedAt": "2026-11-17T06:13:04.800Z",
-  "count": 10,
+  "generatedAt": "2026-12-23T02:30:50.015Z",
+  "count": 11,
   "sites": [
     {
       "repo": "logic77lhl/logic77lhl.github.io",
@@ -22,9 +22,9 @@
         "portfolio",
         "static-site"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-12-22",
       "created": "2026-11-06",
-      "sizeKB": 1485,
+      "sizeKB": 1953,
       "stars": 0,
       "order": 0,
       "note": ""
@@ -43,9 +43,9 @@
       ],
       "lang": "JavaScript",
       "topics": [],
-      "pushed": "2026-11-16",
+      "pushed": "2026-12-22",
       "created": "2026-11-16",
-      "sizeKB": 314,
+      "sizeKB": 1618,
       "stars": 0,
       "order": 10,
       "note": ""
@@ -62,7 +62,7 @@
         "Python",
         "GitHub Actions"
       ],
-      "lang": "Python",
+      "lang": "HTML",
       "topics": [
         "data-pipeline",
         "github-actions",
@@ -70,9 +70,9 @@
         "quant",
         "stock"
       ],
-      "pushed": "2026-11-17",
+      "pushed": "2026-12-22",
       "created": "2026-08-26",
-      "sizeKB": 40554,
+      "sizeKB": 23997,
       "stars": 0,
       "order": 20,
       "note": ""
@@ -98,9 +98,9 @@
         "open-source-analytics",
         "python"
       ],
-      "pushed": "2026-11-17",
+      "pushed": "2026-12-23",
       "created": "2026-09-14",
-      "sizeKB": 8418,
+      "sizeKB": 20512,
       "stars": 0,
       "order": 30,
       "note": ""
@@ -154,9 +154,9 @@
         "spaced-repetition",
         "vocabulary"
       ],
-      "pushed": "2026-11-09",
+      "pushed": "2026-12-21",
       "created": "2026-10-29",
-      "sizeKB": 2492,
+      "sizeKB": 2557,
       "stars": 0,
       "order": 50,
       "note": ""
@@ -256,11 +256,32 @@
         "static-site",
         "yearbook"
       ],
-      "pushed": "2026-11-09",
+      "pushed": "2026-12-01",
       "created": "2026-10-27",
       "sizeKB": 11164,
       "stars": 0,
       "order": 90,
+      "note": ""
+    },
+    {
+      "repo": "logic77lhl/hardware-specs",
+      "name": "hardware-specs",
+      "url": "https://logic77lhl.github.io/hardware-specs/",
+      "title": "硬件规格速览",
+      "tagline": "8 大硬件板块 138 个型号的量化指标，官方来源可点、每月自动更新跑分",
+      "group": "工具",
+      "cover": "hardware-specs.png",
+      "stack": [
+        "静态站点",
+        "GitHub Actions"
+      ],
+      "lang": "JavaScript",
+      "topics": [],
+      "pushed": "2026-12-23",
+      "created": "2026-12-23",
+      "sizeKB": 0,
+      "stars": 0,
+      "order": 100,
       "note": ""
     }
   ]

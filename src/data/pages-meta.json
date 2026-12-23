@@ -1,7 +1,7 @@
 {
   "owner": "logic77lhl",
   "note": "手写元数据：标题、一句话、分类、封面、排序。脚本只从这里取「人话」，其余字段（更新时间、语言、体积）每次同步都从 GitHub API 重取。",
-  "groups": ["主站", "数据", "学习", "内容"],
+  "groups": ["主站", "数据", "学习", "内容", "工具"],
   "sites": {
     "logic77lhl.github.io": {
       "title": "十三个尝试",
@@ -82,6 +82,14 @@
       "cover": "film-annual.png",
       "stack": ["JavaScript", "数据可视化"],
       "order": 90
+    },
+    "hardware-specs": {
+      "title": "硬件规格速览",
+      "tagline": "8 大硬件板块 138 个型号的量化指标，官方来源可点、每月自动更新跑分",
+      "group": "工具",
+      "cover": "hardware-specs.png",
+      "stack": ["静态站点", "GitHub Actions"],
+      "order": 100
     }
   }
 }
