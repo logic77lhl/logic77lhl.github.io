@@ -3,7 +3,8 @@ title: AI Engineering Lab
 tagline: 从 Hugging Face 和 PyTorch 到基础算法与全栈工程的 28 篇中文实战课程
 group: 学习
 repo: logic77lhl/ai-engineering-lab
-repoPrivate: true
+repoPrivate: false
+demo: https://logic77lhl.github.io/ai-engineering-lab/
 stack: ["Jupyter Notebook", "PyTorch", "FastAPI", "SQLite"]
 order: 14
 started: "2026-12"
@@ -16,7 +17,7 @@ stats:
     label: "API 集成测试"
 ---
 
-最初的课程聚焦 Hugging Face，但只会调用 AI API 还不足以做好一个完整项目。这个仓库把学习路线延伸到机器学习基础、Transformer、Agent、推理系统，再补上算法、后端、数据库、前端与软件工程。
+最初的课程聚焦 Hugging Face，但只会调用 AI API 还不足以做好一个完整项目。这个仓库把学习路线延伸到机器学习基础、Transformer、Agent、推理系统，再补上算法、后端、数据库、前端与软件工程。现在有独立的[课程地图与 Notebook 目录](https://logic77lhl.github.io/ai-engineering-lab/)：在站点里按目标选路线、搜课程，点击后直接进入对应 GitHub Notebook；页面不嵌入其他站点。
 
 ## 课程路线
 
@@ -34,4 +35,4 @@ stats:
 
 [HF 探索打卡](https://logic77lhl.github.io/hf-quest/)负责拆分路径和记录进度；这个仓库负责实际运行课程实验。[Stanford AI 课程地图](https://logic77lhl.github.io/stanford-ai-courses/)和 [AI Atlas](https://logic77lhl.github.io/ai-atlas/)则补充课程来源与概念全景。
 
-此页公开展示课程路线与项目说明；课程代码仓库目前为私有。
+这个项目把不同站点的职责分开： [HF 探索打卡](https://logic77lhl.github.io/hf-quest/)负责 HF 路径和进度，[Stanford AI 课程地图](https://logic77lhl.github.io/stanford-ai-courses/)提供课程结构参考，[AI Engineering Lab 独立课程站](https://logic77lhl.github.io/ai-engineering-lab/)则围绕本仓库的 28 篇练习提供路线和源码入口。课程代码仓库现已公开。

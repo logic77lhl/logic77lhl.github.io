@@ -67,6 +67,15 @@
       "stack": ["单文件 HTML", "离线可用"],
       "order": 70
     },
+    "ai-engineering-lab": {
+      "title": "AI Engineering Lab",
+      "tagline": "独立课程地图：按路线浏览 28 篇 Hugging Face、AI 系统与软件工程实战 Notebook",
+      "group": "学习",
+      "cover": null,
+      "url": "https://logic77lhl.github.io/ai-engineering-lab/",
+      "stack": ["独立静态站点", "Notebook 课程索引"],
+      "order": 65
+    },
     "ai-knowledge-base": {
       "title": "AI 知识库",
       "tagline": "从基础概念到前沿技术，VitePress 文档站",
@@ -92,24 +101,5 @@
       "order": 100
     }
   },
-  "extraSites": [
-    {
-      "repo": "logic77lhl/ai-engineering-lab",
-      "name": "ai-engineering-lab",
-      "url": "https://logic77lhl.github.io/projects/ai-engineering-lab/",
-      "title": "AI Engineering Lab",
-      "tagline": "28 篇中文实战 Notebook：Hugging Face、PyTorch、基础算法与全栈工程",
-      "group": "学习",
-      "cover": null,
-      "stack": ["Jupyter Notebook", "FastAPI", "SQLite"],
-      "lang": "Jupyter Notebook",
-      "topics": ["machine-learning", "software-engineering"],
-      "pushed": "2026-12-28",
-      "created": "2026-12-28",
-      "sizeKB": 181,
-      "stars": 0,
-      "order": 65,
-      "note": "作品集项目介绍页；课程仓库目前为私有"
-    }
-  ]
+  "extraSites": []
 }
