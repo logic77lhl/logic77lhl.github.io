@@ -33,6 +33,8 @@ stats:
 
 ## 与其他学习入口的关系
 
-[HF 探索打卡](https://logic77lhl.github.io/hf-quest/)负责拆分路径和记录进度；这个仓库负责实际运行课程实验。[Stanford AI 课程地图](https://logic77lhl.github.io/stanford-ai-courses/)和 [AI Atlas](https://logic77lhl.github.io/ai-atlas/)则补充课程来源与概念全景。
+- [AI Engineering Lab 独立课程站](https://logic77lhl.github.io/ai-engineering-lab/)围绕本仓库的 28 篇练习提供路线和源码入口，点击课程直接打开 Notebook；不嵌入其他站点。
+- [HF 探索打卡](https://logic77lhl.github.io/hf-quest/)负责 HF 学习路径与个人进度；本仓库负责实际运行课程实验。
+- [Stanford AI 课程地图](https://logic77lhl.github.io/stanford-ai-courses/)提供大学课程结构参考，[AI Atlas](https://logic77lhl.github.io/ai-atlas/)补充 AI 概念全景。
 
-这个项目把不同站点的职责分开： [HF 探索打卡](https://logic77lhl.github.io/hf-quest/)负责 HF 路径和进度，[Stanford AI 课程地图](https://logic77lhl.github.io/stanford-ai-courses/)提供课程结构参考，[AI Engineering Lab 独立课程站](https://logic77lhl.github.io/ai-engineering-lab/)则围绕本仓库的 28 篇练习提供路线和源码入口。课程代码仓库现已公开。
+课程代码仓库现已公开。
