@@ -26,7 +26,8 @@ const relLabel = (d: string) => {
   if (n < 7) return `${n} 天前`;
   return d.slice(5).replace("-", "/");
 };
-const fmtSize = (kb: number) => (kb >= 1024 ? `${(kb / 1024).toFixed(1)} MB` : `${kb} KB`);
+const fmtSize = (kb: number) =>
+  kb === 0 ? "—" : kb >= 1024 ? `${(kb / 1024).toFixed(1)} MB` : `${kb} KB`;
 
 const fresh7 = sites.filter((s) => daysAgo(s.pushed) <= 7).length;
 const totalKB = sites.reduce((n, s) => n + s.sizeKB, 0);
@@ -483,7 +484,9 @@ const byPushed = [...sites].sort((a, b) => b.pushed.localeCompare(a.pushed));
                             <span class="mono">{relLabel(s.pushed)}</span>
                             <span class="mono">{fmtSize(s.sizeKB)}</span>
                             <span class="spacer"></span>
-                            <a class="repo" href={`https://github.com/${s.repo}`} target="_blank" rel="noreferrer">repo ↗</a>
+                            <a class="repo" href={`https://github.com/${s.repo}`} target="_blank" rel="noreferrer">
+                              {s.note?.includes("私有") ? "私有仓库 ↗" : "repo ↗"}
+                            </a>
                           </div>
                         </div>
                       </article>

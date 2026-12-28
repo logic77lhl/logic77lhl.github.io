@@ -1,6 +1,6 @@
 {
   "owner": "logic77lhl",
-  "note": "手写元数据：标题、一句话、分类、封面、排序。脚本只从这里取「人话」，其余字段（更新时间、语言、体积）每次同步都从 GitHub API 重取。",
+  "note": "手写元数据：标题、一句话、分类、封面、排序。普通站点的技术数据从 GitHub API 重取；extraSites 用于收录作品集内的独立项目介绍页。",
   "groups": ["主站", "数据", "学习", "内容", "工具"],
   "sites": {
     "logic77lhl.github.io": {
@@ -91,5 +91,25 @@
       "stack": ["静态站点", "GitHub Actions"],
       "order": 100
     }
-  }
+  },
+  "extraSites": [
+    {
+      "repo": "logic77lhl/ai-engineering-lab",
+      "name": "ai-engineering-lab",
+      "url": "https://logic77lhl.github.io/projects/ai-engineering-lab/",
+      "title": "AI Engineering Lab",
+      "tagline": "28 篇中文实战 Notebook：Hugging Face、PyTorch、基础算法与全栈工程",
+      "group": "学习",
+      "cover": null,
+      "stack": ["Jupyter Notebook", "FastAPI", "SQLite"],
+      "lang": "Jupyter Notebook",
+      "topics": ["machine-learning", "software-engineering"],
+      "pushed": "2026-12-28",
+      "created": "2026-12-28",
+      "sizeKB": 181,
+      "stars": 0,
+      "order": 65,
+      "note": "作品集项目介绍页；课程仓库目前为私有"
+    }
+  ]
 }

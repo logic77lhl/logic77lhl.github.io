@@ -9,6 +9,7 @@ const projects = defineCollection({
     tagline: z.string(),
     group: z.enum(["学习", "工具", "数据", "内容"]),
     repo: z.string(),
+    repoPrivate: z.boolean().default(false),
     demo: z.string().url().optional(),
     cover: z.string().optional(),
     stack: z.array(z.string()).default([]),

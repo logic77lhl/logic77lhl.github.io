@@ -1,7 +1,7 @@
 {
   "owner": "logic77lhl",
-  "generatedAt": "2026-12-23T02:30:50.015Z",
-  "count": 11,
+  "generatedAt": "2026-12-28T04:51:36.431Z",
+  "count": 13,
   "sites": [
     {
       "repo": "logic77lhl/logic77lhl.github.io",
@@ -22,9 +22,9 @@
         "portfolio",
         "static-site"
       ],
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-27",
       "created": "2026-11-06",
-      "sizeKB": 1953,
+      "sizeKB": 2325,
       "stars": 0,
       "order": 0,
       "note": ""
@@ -43,9 +43,9 @@
       ],
       "lang": "JavaScript",
       "topics": [],
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-27",
       "created": "2026-11-16",
-      "sizeKB": 1618,
+      "sizeKB": 1820,
       "stars": 0,
       "order": 10,
       "note": ""
@@ -70,9 +70,9 @@
         "quant",
         "stock"
       ],
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-27",
       "created": "2026-08-26",
-      "sizeKB": 23997,
+      "sizeKB": 24818,
       "stars": 0,
       "order": 20,
       "note": ""
@@ -98,10 +98,10 @@
         "open-source-analytics",
         "python"
       ],
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-27",
       "created": "2026-09-14",
-      "sizeKB": 20512,
-      "stars": 0,
+      "sizeKB": 22735,
+      "stars": 1,
       "order": 30,
       "note": ""
     },
@@ -187,6 +187,31 @@
       "stars": 0,
       "order": 60,
       "note": ""
+    },
+    {
+      "repo": "logic77lhl/ai-engineering-lab",
+      "name": "ai-engineering-lab",
+      "url": "https://logic77lhl.github.io/projects/ai-engineering-lab/",
+      "title": "AI Engineering Lab",
+      "tagline": "28 篇中文实战 Notebook：Hugging Face、PyTorch、基础算法与全栈工程",
+      "group": "学习",
+      "cover": null,
+      "stack": [
+        "Jupyter Notebook",
+        "FastAPI",
+        "SQLite"
+      ],
+      "lang": "Jupyter Notebook",
+      "topics": [
+        "machine-learning",
+        "software-engineering"
+      ],
+      "pushed": "2026-12-28",
+      "created": "2026-12-28",
+      "sizeKB": 181,
+      "stars": 0,
+      "order": 65,
+      "note": "作品集项目介绍页；课程仓库目前为私有"
     },
     {
       "repo": "logic77lhl/ai-atlas",
@@ -276,12 +301,50 @@
         "GitHub Actions"
       ],
       "lang": "JavaScript",
-      "topics": [],
-      "pushed": "2026-12-23",
+      "topics": [
+        "benchmarks",
+        "cpu",
+        "github-pages",
+        "gpu",
+        "hardware",
+        "hardware-specs",
+        "motherboard",
+        "static-site"
+      ],
+      "pushed": "2026-12-28",
       "created": "2026-12-23",
-      "sizeKB": 0,
+      "sizeKB": 369,
       "stars": 0,
       "order": 100,
+      "note": ""
+    },
+    {
+      "repo": "logic77lhl/china-quality-equity-research",
+      "name": "china-quality-equity-research",
+      "url": "https://logic77lhl.github.io/china-quality-equity-research/",
+      "title": "china-quality-equity-research",
+      "tagline": "观企 · 本季度：财报三色复核 × 价格层 KDJ-J × 估值提醒 2.2 × 研究队列（季度化交付，v2.2）",
+      "group": "数据",
+      "cover": null,
+      "stack": [
+        "HTML",
+        "a-share",
+        "china-stock"
+      ],
+      "lang": "HTML",
+      "topics": [
+        "a-share",
+        "china-stock",
+        "equity-research",
+        "fundamental-analysis",
+        "valuation",
+        "value-investing"
+      ],
+      "pushed": "2026-12-28",
+      "created": "2026-12-24",
+      "sizeKB": 21123,
+      "stars": 0,
+      "order": 999,
       "note": ""
     }
   ]

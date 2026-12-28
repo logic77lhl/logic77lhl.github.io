@@ -55,7 +55,9 @@ const ogImage = d.cover ? covers[`../../assets/covers/${d.cover}`]?.src : undefi
           }
           <div class="proj-meta">
             {d.demo && <a class="btn primary" href={d.demo} target="_blank" rel="noreferrer">打开在线版 ↗</a>}
-            <a class="btn" href={repoUrl} target="_blank" rel="noreferrer">源码 ↗</a>
+            <a class="btn" href={repoUrl} target="_blank" rel="noreferrer">
+              {d.repoPrivate ? "源码（私有）↗" : "源码 ↗"}
+            </a>
             {updated && <span class="btn" style="border-style:dashed;color:var(--dim2)">更新于 {updated}</span>}
           </div>
         </div>

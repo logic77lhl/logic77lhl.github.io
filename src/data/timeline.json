@@ -11,5 +11,6 @@
   { "date": "2026-10-29", "slug": "word-checkin", "title": "词途", "group": "学习" },
   { "date": "2026-10-30", "slug": "stanford-ai-courses", "title": "Stanford AI 课程地图", "group": "学习" },
   { "date": "2026-11-01", "slug": "opencode-remote-tailscale", "title": "OpenCode Remote", "group": "工具" },
-  { "date": "2026-11-02", "slug": "wxarchive", "title": "wxarchive", "group": "工具" }
+  { "date": "2026-11-02", "slug": "wxarchive", "title": "wxarchive", "group": "工具" },
+  { "date": "2026-12-28", "slug": "ai-engineering-lab", "title": "AI Engineering Lab", "group": "学习" }
 ]

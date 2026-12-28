@@ -86,6 +86,11 @@ const main = async () => {
     };
   });
 
+  const extraSites = (meta.extraSites ?? []).map((site) => ({
+    ...site,
+    url: site.url.endsWith("/") ? site.url : `${site.url}/`,
+  }));
+  sites.push(...extraSites);
   sites.sort((a, b) => a.order - b.order || a.name.localeCompare(b.name));
 
   const out = {
