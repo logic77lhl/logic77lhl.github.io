@@ -1,7 +1,7 @@
 {
   "owner": "logic77lhl",
-  "generatedAt": "2026-12-28T06:59:01.608Z",
-  "count": 13,
+  "generatedAt": "2026-12-29T02:13:38.840Z",
+  "count": 12,
   "sites": [
     {
       "repo": "logic77lhl/logic77lhl.github.io",
@@ -24,10 +24,14 @@
       ],
       "pushed": "2026-12-28",
       "created": "2026-11-06",
-      "sizeKB": 2330,
+      "sizeKB": 2333,
       "stars": 0,
       "order": 0,
-      "note": ""
+      "note": "",
+      "archived": false,
+      "httpStatus": 200,
+      "htmlKB": 19,
+      "probeMs": 743
     },
     {
       "repo": "logic77lhl/competition-radar",
@@ -43,12 +47,16 @@
       ],
       "lang": "JavaScript",
       "topics": [],
-      "pushed": "2026-12-27",
+      "pushed": "2026-12-28",
       "created": "2026-11-16",
-      "sizeKB": 1820,
+      "sizeKB": 1858,
       "stars": 0,
       "order": 10,
-      "note": ""
+      "note": "",
+      "archived": false,
+      "httpStatus": 200,
+      "htmlKB": 61,
+      "probeMs": 1079
     },
     {
       "repo": "logic77lhl/daily-stock-metrics",
@@ -70,12 +78,16 @@
         "quant",
         "stock"
       ],
-      "pushed": "2026-12-27",
+      "pushed": "2026-12-29",
       "created": "2026-08-26",
-      "sizeKB": 24818,
+      "sizeKB": 25003,
       "stars": 0,
       "order": 20,
-      "note": ""
+      "note": "",
+      "archived": false,
+      "httpStatus": 200,
+      "htmlKB": 89,
+      "probeMs": 995
     },
     {
       "repo": "logic77lhl/star-pulse",
@@ -98,12 +110,16 @@
         "open-source-analytics",
         "python"
       ],
-      "pushed": "2026-12-27",
+      "pushed": "2026-12-28",
       "created": "2026-09-14",
-      "sizeKB": 22735,
+      "sizeKB": 22789,
       "stars": 1,
       "order": 30,
-      "note": ""
+      "note": "",
+      "archived": false,
+      "httpStatus": 200,
+      "htmlKB": 49,
+      "probeMs": 1030
     },
     {
       "repo": "logic77lhl/stanford-ai-courses",
@@ -132,7 +148,11 @@
       "sizeKB": 4594,
       "stars": 0,
       "order": 40,
-      "note": ""
+      "note": "",
+      "archived": false,
+      "httpStatus": 200,
+      "htmlKB": 15,
+      "probeMs": 953
     },
     {
       "repo": "logic77lhl/word-checkin",
@@ -159,7 +179,11 @@
       "sizeKB": 2557,
       "stars": 0,
       "order": 50,
-      "note": ""
+      "note": "",
+      "archived": false,
+      "httpStatus": 200,
+      "htmlKB": 130,
+      "probeMs": 1214
     },
     {
       "repo": "logic77lhl/hf-quest",
@@ -186,7 +210,11 @@
       "sizeKB": 396,
       "stars": 0,
       "order": 60,
-      "note": ""
+      "note": "",
+      "archived": false,
+      "httpStatus": 200,
+      "htmlKB": 119,
+      "probeMs": 1235
     },
     {
       "repo": "logic77lhl/ai-engineering-lab",
@@ -204,10 +232,14 @@
       "topics": [],
       "pushed": "2026-12-28",
       "created": "2026-12-28",
-      "sizeKB": 468,
+      "sizeKB": 831,
       "stars": 0,
       "order": 65,
-      "note": ""
+      "note": "",
+      "archived": false,
+      "httpStatus": 200,
+      "htmlKB": 9,
+      "probeMs": 968
     },
     {
       "repo": "logic77lhl/ai-atlas",
@@ -234,28 +266,11 @@
       "sizeKB": 120,
       "stars": 0,
       "order": 70,
-      "note": ""
-    },
-    {
-      "repo": "logic77lhl/ai-knowledge-base",
-      "name": "ai-knowledge-base",
-      "url": "https://logic77lhl.github.io/ai-knowledge-base/",
-      "title": "AI 知识库",
-      "tagline": "从基础概念到前沿技术，VitePress 文档站",
-      "group": "学习",
-      "cover": "ai-knowledge-base.png",
-      "stack": [
-        "VitePress",
-        "Markdown"
-      ],
-      "lang": "",
-      "topics": [],
-      "pushed": "2026-11-06",
-      "created": "2026-09-08",
-      "sizeKB": 42,
-      "stars": 0,
-      "order": 80,
-      "note": ""
+      "note": "",
+      "archived": false,
+      "httpStatus": 200,
+      "htmlKB": 53,
+      "probeMs": 1025
     },
     {
       "repo": "logic77lhl/film-annual",
@@ -282,14 +297,18 @@
       "sizeKB": 11164,
       "stars": 0,
       "order": 90,
-      "note": ""
+      "note": "",
+      "archived": false,
+      "httpStatus": 200,
+      "htmlKB": 69,
+      "probeMs": 1028
     },
     {
       "repo": "logic77lhl/hardware-specs",
       "name": "hardware-specs",
       "url": "https://logic77lhl.github.io/hardware-specs/",
       "title": "硬件规格速览",
-      "tagline": "8 大硬件板块 138 个型号的量化指标，官方来源可点、每月自动更新跑分",
+      "tagline": "CPU / GPU / 内存 / 硬盘等 8 大板块的量化指标，官方来源可点、每月自动更新跑分",
       "group": "工具",
       "cover": "hardware-specs.png",
       "stack": [
@@ -307,12 +326,16 @@
         "motherboard",
         "static-site"
       ],
-      "pushed": "2026-12-28",
+      "pushed": "2026-12-29",
       "created": "2026-12-23",
-      "sizeKB": 369,
+      "sizeKB": 1278,
       "stars": 0,
       "order": 100,
-      "note": ""
+      "note": "",
+      "archived": false,
+      "httpStatus": 200,
+      "htmlKB": 5,
+      "probeMs": 1285
     },
     {
       "repo": "logic77lhl/china-quality-equity-research",
@@ -336,12 +359,16 @@
         "valuation",
         "value-investing"
       ],
-      "pushed": "2026-12-28",
+      "pushed": "2026-12-29",
       "created": "2026-12-24",
-      "sizeKB": 21123,
+      "sizeKB": 21968,
       "stars": 0,
       "order": 999,
-      "note": ""
+      "note": "",
+      "archived": false,
+      "httpStatus": 200,
+      "htmlKB": 1007,
+      "probeMs": 1625
     }
   ]
 }

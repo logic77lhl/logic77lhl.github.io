@@ -1,7 +1,8 @@
 {
   "owner": "logic77lhl",
-  "note": "手写元数据：标题、一句话、分类、封面、排序。普通站点的技术数据从 GitHub API 重取；extraSites 用于收录作品集内的独立项目介绍页。",
+  "note": "手写元数据：标题、一句话、分类、封面、排序。普通站点的技术数据从 GitHub API 重取；extraSites 用于收录作品集内的独立项目介绍页。hidden 里的仓库不进入 /sites/ 索引（下架/归档）。",
   "groups": ["主站", "数据", "学习", "内容", "工具"],
+  "hidden": ["ai-knowledge-base"],
   "sites": {
     "logic77lhl.github.io": {
       "title": "十三个尝试",
@@ -94,7 +95,7 @@
     },
     "hardware-specs": {
       "title": "硬件规格速览",
-      "tagline": "8 大硬件板块 138 个型号的量化指标，官方来源可点、每月自动更新跑分",
+      "tagline": "CPU / GPU / 内存 / 硬盘等 8 大板块的量化指标，官方来源可点、每月自动更新跑分",
       "group": "工具",
       "cover": "hardware-specs.png",
       "stack": ["静态站点", "GitHub Actions"],

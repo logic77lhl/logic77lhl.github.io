@@ -4,7 +4,7 @@
  *
  * 数据分两层，别混：
  *   src/data/pages-meta.json  手写的部分（标题 / 一句话 / 分类 / 封面 / 排序）
- *   src/data/pages.json       本脚本生成的部分（URL / 更新时间 / 语言 / 体积 / stars）
+ *   src/data/pages.json       本脚本生成的部分（URL / 更新时间 / 语言 / 体积 / stars / 首页体检 httpStatus·htmlKB·archived）
  *
  * 跑法：npm run pages
  * CI：deploy.yml 在 build 前跑一次，每天 cron 重新部署，所以新增 Pages 仓库会自动上榜。
@@ -52,12 +52,33 @@ const listRepos = async () => {
   return all;
 };
 
+/**
+ * 构建期内容体检：只抓首页 HTML，记录状态码与首页字节数。
+ * 用来区分「能连上」和「有内容」——空壳页、归档仓会在 /sites/ 上标出来。
+ * 失败不抛错：status=0 表示探测失败，保留站点但仍计入待补。
+ */
+const probe = async (url) => {
+  const started = Date.now();
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 12000);
+  try {
+    const res = await fetch(url, { redirect: "follow", signal: ctrl.signal, headers });
+    const html = await res.text();
+    return { httpStatus: res.status, htmlKB: Math.round(html.length / 1024), probeMs: Date.now() - started };
+  } catch {
+    return { httpStatus: 0, htmlKB: 0, probeMs: Date.now() - started };
+  } finally {
+    clearTimeout(timer);
+  }
+};
+
 const main = async () => {
   const meta = JSON.parse(await readFile(META_URL, "utf8"));
   const repos = await listRepos();
-  const pagesRepos = repos.filter((repo) => repo.has_pages);
+  const hidden = new Set(meta.hidden ?? []);
+  const pagesRepos = repos.filter((repo) => repo.has_pages && !hidden.has(repo.name));
 
-  const sites = pagesRepos.map((repo) => {
+  const sites = await Promise.all(pagesRepos.map(async (repo) => {
     const manual = meta.sites?.[repo.name] ?? {};
     const isUserSite = repo.name.toLowerCase() === `${OWNER_FALLBACK}.github.io`;
     const url = isUserSite
@@ -83,8 +104,10 @@ const main = async () => {
       stars: repo.stargazers_count ?? 0,
       order: manual.order ?? 999,
       note: manual.note ?? "",
+      archived: Boolean(repo.archived),
+      ...(await probe(url)),
     };
-  });
+  }));
 
   const extraSites = (meta.extraSites ?? []).map((site) => ({
     ...site,
@@ -106,7 +129,7 @@ const main = async () => {
   console.log(`${sites.length} 个 Pages 站点 → src/data/pages.json`);
   for (const s of sites) {
     console.log(
-      `  ${pad(s.group, 4)} ${pad(s.name, 24)} ${pad(s.pushed, 11)} ${s.sizeKB}KB  ${s.url}`,
+      `  ${pad(s.group, 4)} ${pad(s.name, 24)} ${pad(s.pushed, 11)} ${pad(String(s.sizeKB), 7)}KB  http=${pad(String(s.httpStatus), 3)} ${pad(String(s.htmlKB), 4)}KB  ${s.url}`,
     );
   }
 };

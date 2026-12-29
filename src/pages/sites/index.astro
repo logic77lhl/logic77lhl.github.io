@@ -30,6 +30,10 @@ const fmtSize = (kb: number) =>
   kb === 0 ? "—" : kb >= 1024 ? `${(kb / 1024).toFixed(1)} MB` : `${kb} KB`;
 
 const fresh7 = sites.filter((s) => daysAgo(s.pushed) <= 7).length;
+/** 待补：归档仓、探测失败、或首页极小且 60 天没动过（只有壳没有内容）。 */
+const isThin = (s: any) =>
+  Boolean(s.archived) || s.httpStatus === 0 || ((s.htmlKB ?? 999) < 8 && daysAgo(s.pushed) > 60);
+const thinCount = sites.filter(isThin).length;
 const totalKB = sites.reduce((n, s) => n + s.sizeKB, 0);
 const syncedAt = data.generatedAt.slice(0, 10);
 
@@ -405,6 +409,7 @@ const byPushed = [...sites].sort((a, b) => b.pushed.localeCompare(a.pushed));
             <div class="stat good"><div class="v" id="sOn">–</div><div class="k">在线</div></div>
             <div class="stat bad"><div class="v" id="sOff">–</div><div class="k">离线 / 不可达</div></div>
             <div class="stat warn"><div class="v">{fresh7}</div><div class="k">7 天内更新</div></div>
+            <div class="stat"><div class="v">{thinCount}</div><div class="k">待补 / 归档</div></div>
             <div class="stat"><div class="v">{(totalKB / 1024).toFixed(0)}<span style="font-size:14px;color:var(--ink-3)"> MB</span></div><div class="k">仓库体积合计</div></div>
             <div class="stat"><div class="v">{groups.length}</div><div class="k">分类</div></div>
           </div>
@@ -477,6 +482,8 @@ const byPushed = [...sites].sort((a, b) => b.pushed.localeCompare(a.pushed));
                           <div class="rowchips">
                             <span class={`chip g-${slug[s.group] ?? "tool"}`}>{s.group}</span>
                             {s.stack.slice(0, 2).map((t) => <span class="chip plain">{t}</span>)}
+                            {s.archived && <span class="chip plain" title="GitHub 仓库已归档">已归档</span>}
+                            {!s.archived && isThin(s) && <span class="chip plain" title="首页内容过少或长期未更新">待补</span>}
                           </div>
                           <h3><a href={s.url} target="_blank" rel="noreferrer">{s.title}</a></h3>
                           <p class="tagline">{s.tagline}</p>
@@ -551,7 +558,9 @@ const byPushed = [...sites].sort((a, b) => b.pushed.localeCompare(a.pushed));
             数据：GitHub API（<code>repos?type=owner</code> → 过滤 <code>has_pages</code>）· 同步于 {syncedAt} ·
             每日由 GitHub Actions 重跑 <code>scripts/sync-pages.mjs</code> 后重新部署。<br />
             在线状态是浏览器端可达性探测（<code>fetch no-cors</code> + 8s 超时）：只判断「能不能连上」，
-            分不出 200 和 404；跨域也拿不到状态码与响应时间。
+            分不出 200 和 404；跨域也拿不到状态码与响应时间。<br />
+            内容体检在构建期完成：<code>sync-pages.mjs</code> 抓每个站点首页，记录 HTTP 状态、首页字节数；
+            GitHub 标记为 archived、探测失败、或首页 &lt;8 KB 且 60 天未更新的站点标为「待补 / 归档」。
           </p>
         </section>
       </div>
