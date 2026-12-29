@@ -21,7 +21,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # 同步「全部 Pages 站点」清单。失败不挡部署：pages.json 是提交在仓库里的，
       # 上一次成功的快照仍然能构建，宁可用旧数据也不要把站点发不出去。
