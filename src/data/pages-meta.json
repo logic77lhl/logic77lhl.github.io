@@ -1,11 +1,11 @@
 {
   "owner": "logic77lhl",
-  "note": "手写元数据：标题、一句话、分类、封面、排序。普通站点的技术数据从 GitHub API 重取；extraSites 用于收录作品集内的独立项目介绍页。hidden 里的仓库不进入 /sites/ 索引（下架/归档）。",
+  "note": "手写元数据：标题、一句话、分类、封面、排序；一句话里的数字由 scripts/refresh-descriptions.mjs 从上游数据自动重算。普通站点的技术数据从 GitHub API 重取；extraSites 用于收录作品集内的独立项目介绍页。hidden 里的仓库不进入 /sites/ 索引（下架/归档）。",
   "groups": ["主站", "数据", "学习", "内容", "工具"],
   "hidden": ["ai-knowledge-base"],
   "sites": {
     "logic77lhl.github.io": {
-      "title": "做得到，然后呢？",
+      "title": "十三个尝试",
       "tagline": "主站：做得到，和值得做，不是一回事",
       "group": "主站",
       "cover": "hub.png",
@@ -46,7 +46,7 @@
     },
     "word-checkin": {
       "title": "词途 · 背单词打卡",
-      "tagline": "四六级 / 考研 / 雅思 12,254 词，打开就能背，进度存本地",
+      "tagline": "四六级 / 考研 / 雅思 13,358 词，打开就能背，进度存本地",
       "group": "学习",
       "cover": "word-checkin.png",
       "stack": ["单文件 HTML", "localStorage"],

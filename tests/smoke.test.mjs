@@ -100,3 +100,14 @@ test('开源基础文件齐备（LICENSE / SECURITY / dependabot）', () => {
     assert.ok(existsSync(join(ROOT, f)), f);
   }
 });
+
+test('描述数字由上游数据自动刷新（T-09）', () => {
+  const script = read('scripts/refresh-descriptions.mjs');
+  for (const repo of ['word-checkin', 'ai-atlas', 'hardware-specs', 'star-pulse',
+                      'stanford-ai-courses', 'film-annual', 'ai-engineering-lab']) {
+    assert.ok(script.includes(repo), `缺上游数据源 ${repo}`);
+  }
+  assert.doesNotThrow(() => execFileSync(process.execPath, ['--check', join(ROOT, 'scripts/refresh-descriptions.mjs')]));
+  assert.ok(existsSync(join(ROOT, '.github/workflows/refresh-descriptions.yml')));
+  assert.match(META.note || '', /refresh-descriptions\.mjs/);
+});
