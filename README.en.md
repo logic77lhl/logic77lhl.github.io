@@ -2,7 +2,7 @@
 
 # logic77lhl.github.io
 
-A hub page for 13 open-source projects. Static, no backend, no tracking scripts.
+A hub page for my open-source projects. Static, no backend, no tracking scripts.
 
 Live: **https://logic77lhl.github.io**
 

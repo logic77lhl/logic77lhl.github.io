@@ -13,7 +13,7 @@ const projects = defineCollection({
     demo: z.string().url().optional(),
     cover: z.string().optional(),
     stack: z.array(z.string()).default([]),
-    status: z.enum(["active", "wip", "paused"]).default("active"),
+    status: z.enum(["持续使用", "持续探索", "完成使命"]).optional(),
     stats: z
       .array(z.object({ value: z.string(), label: z.string() }))
       .default([]),

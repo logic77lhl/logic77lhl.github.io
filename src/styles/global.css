@@ -212,6 +212,10 @@ img { display: block; max-width: 100%; }
   color: var(--dim);
 }
 
+.lede p { margin: 0 0 12px; }
+.lede p:last-child { margin-bottom: 0; }
+.lede strong { color: var(--text); font-weight: 600; }
+
 /* 首屏两栏：左边陈述，右边两段旁白 */
 .hero-grid {
   display: grid;
@@ -243,6 +247,9 @@ img { display: block; max-width: 100%; }
   line-height: 1.9;
   color: var(--dim);
 }
+
+.hero-aside .note p { margin: 0 0 14px; }
+.hero-aside .note p:last-child { margin-bottom: 0; }
 
 .hero-aside .pull {
   margin: 0;
@@ -465,6 +472,23 @@ img { display: block; max-width: 100%; }
   font-family: var(--mono);
   font-size: 10.5px;
   color: var(--dim2);
+}
+
+.card-flags {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-tag {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  padding: 3px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--line2);
+  color: var(--dim2);
+  white-space: nowrap;
 }
 
 .live-tag {
@@ -744,39 +768,62 @@ img { display: block; max-width: 100%; }
   padding-bottom: 2px;
 }
 
-/* ---------- about ---------- */
+/* ---------- essay ---------- */
 
-.about-grid {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  gap: 48px;
-  align-items: start;
+.essay {
+  max-width: 720px;
+  margin: 0 auto;
 }
 
-.about p {
-  margin: 0 0 16px;
-  font-size: 14.5px;
-  line-height: 1.85;
+.essay-body p,
+.observation p {
+  margin: 0 0 1.05em;
+  font-size: 16.5px;
+  line-height: 1.95;
   color: var(--dim);
 }
 
-.principles { display: grid; gap: 14px; }
+.essay strong { color: var(--text); font-weight: 600; }
 
-.principle {
-  border-left: 1px solid var(--line2);
-  padding: 2px 0 2px 16px;
+.essay-heading {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 27px;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  margin: 64px 0 28px;
+  color: var(--text);
 }
 
-.principle strong {
-  display: block;
-  font-size: 13.5px;
-  margin-bottom: 4px;
+.observation {
+  border-top: 1px solid var(--line);
+  padding-top: 28px;
 }
 
-.principle span {
-  font-size: 12.5px;
-  line-height: 1.6;
-  color: var(--dim2);
+.observation + .observation { margin-top: 40px; }
+
+.observation h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.5;
+  margin: 0 0 16px;
+  color: var(--text);
+}
+
+.observation p {
+  font-size: 15.5px;
+  line-height: 1.9;
+}
+
+.essay-closing {
+  margin: 52px 0 0;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.8;
+  color: var(--text);
 }
 
 /* ---------- 404 ---------- */
@@ -1164,7 +1211,6 @@ img { display: block; max-width: 100%; }
 
 @media (max-width: 900px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
-  .about-grid { grid-template-columns: 1fr; gap: 30px; }
   .hero { padding: 58px 0 44px; }
   .section { padding: 52px 0; }
 

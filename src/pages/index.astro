@@ -20,6 +20,8 @@ const pushed = Object.values(stats as Record<string, { pushed: string }>)
   .map((s) => s.pushed)
   .sort();
 const latest = pushed.at(-1) ?? "";
+const firstMonth = (timeline[0]?.date ?? "").slice(0, 7).replace("-", ".");
+const lastMonth = (timeline.at(-1)?.date ?? "").slice(0, 7).replace("-", ".");
 
 const pushOf = (id: string) => (stats as Record<string, { pushed: string }>)[id]?.pushed;
 
@@ -32,13 +34,22 @@ const latestPosts = (await getCollection("writing", ({ data }) => !data.draft))
   <main>
     <section class="hero">
       <div class="wrap hero-grid">
-        <p class="eyebrow">2026.08 — 2026.12</p>
-        <h1>AI 来了之后，<br />想过的<em>都试了一遍</em>。</h1>
-        <p class="lede">以前一个念头会自己死掉：查资料、搭环境、画界面，想着想着就凉了。AI 把这条路缩成一个下午，于是它们全被做出来。可新问题马上顶上来：做得到，和值得做，不是一回事。</p>
+        <p class="eyebrow">{firstMonth} — {lastMonth}</p>
+        <h1>做得到，<em>然后呢？</em></h1>
+        <div class="lede">
+          <p>AI 来了之后，想过的事情，我几乎都试了一遍。</p>
+          <p>以前，一个念头往往会自己死掉。查资料、搭环境、画界面，光是想到这些前期工作，就足以让人打消念头。</p>
+          <p>AI 把这条路缩短到了一个下午。于是，那些曾经停留在脑子里的想法，一个接一个地变成了现实。</p>
+          <p>但新的问题也随之出现：<strong>做得到，和值得做，从来不是一回事。</strong></p>
+        </div>
 
         <aside class="hero-aside">
-          <p class="note">AI 缩短了从念头到成品的距离，却没有缩短从成品到意义的距离。以前我们死于工程，现在死于选择；以前缺的是手，现在缺的是理由。它治好了拖延症，也揭穿了意义匮乏症。</p>
-          <p class="pull">那个下午不是答案，只是把问题还给了我们。当实现变得廉价，你准备拿有限的一生，兑换什么不廉价的东西？</p>
+          <div class="note">
+            <p>AI 缩短了从念头到成品的距离，却没有缩短从成品到意义的距离。</p>
+            <p>以前，我们受困于实现能力；现在，实现变得越来越容易，真正困难的反而是判断：什么值得开始，什么值得继续，什么又应该适时放下。</p>
+            <p>它治好了拖延症，也让一个更深层的问题浮现出来：意义匮乏。</p>
+          </div>
+          <p class="pull">那个下午不是答案，只是把问题重新交还给了我们。当实现变得廉价，你准备拿有限的一生，去兑换什么不廉价的东西？</p>
         </aside>
 
         <div class="hero-stats">
@@ -59,6 +70,71 @@ const latestPosts = (await getCollection("writing", ({ data }) => !data.draft))
             <span>Last update</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <article class="essay">
+          <div class="section-head">
+            <div>
+              <h2>关于这一轮</h2>
+              <p>一个人，持续探索，一系列「做得到」。</p>
+            </div>
+            <span class="count">ABOUT</span>
+          </div>
+
+          <div class="essay-body">
+            <p>我是 logic77lhl。</p>
+            <p>2017 年注册了 GitHub，空了将近九年，直到今年 8 月 26 日，才放上第一个仓库。</p>
+            <p>像一间开了九年的店，终于摆出了第一件商品。</p>
+            <p>契机是 AI。</p>
+            <p>以前，很多想法还没开始，就已经在对实现成本的估算中夭折了。现在，查资料、搭环境、写代码、做界面，这些曾经足以劝退我的事情，已经不再是难以跨越的门槛。</p>
+            <p>于是，那些曾经停留在脑子里的念头，开始陆续变成现实。</p>
+            <p>有些是一个 HTML 文件，有些是一个 Python 脚本，有些则逐渐发展成更完整的项目。它们规模不同，目的不同，命运也不同。</p>
+            <p>有几个，我至今每天都在用；有几个，做完之后就再也没有打开过；还有一些，可能会继续生长。</p>
+            <p>做完之后，我才慢慢意识到一件事：工具能解决的问题，比我想象的少。</p>
+            <p>做出来，不等于解决了问题；解决了问题，也不等于它值得长期存在。</p>
+            <p>所以，我不太敢轻易说这些项目有多大用处。</p>
+            <p>比较确定的是，现在一个人，即使不懂设计、不会美工，也可以借助 AI，把一件事从念头推到「做出来」的程度。</p>
+            <p>但再往后，事情就不一样了。</p>
+            <p>工具可以帮你开始，却不能替你决定为什么开始；可以帮你完成，却不能替你判断是否值得继续。</p>
+            <p>这一系列项目，与其说是作品集，不如说是一个人借助 AI 不断把念头变成现实的过程。</p>
+            <p>我想记录的不只是做出了什么，还有为什么开始、后来发生了什么，以及哪些东西最终值得留下。</p>
+          </div>
+
+          <h2 class="essay-heading">这一轮之后，我留下了三个观察</h2>
+
+          <section class="observation">
+            <h3>01｜工具管得了启动，管不了坚持</h3>
+            <p>背单词的工具可以提醒我打开，甚至可以帮我安排计划，但它管不了我第四天不想背。</p>
+            <p>以前，我可能会把问题归结为工具不好用、方法不够科学。现在才发现，有些事情缺的从来不是一个更好的工具，而是自己持续投入的意愿。</p>
+            <p>AI 可以降低开始的成本，却不能替人承担坚持的成本。</p>
+          </section>
+
+          <section class="observation">
+            <h3>02｜有些东西，做完就够了</h3>
+            <p>有些项目在交付的那一刻，就已经完成了它们的使命。</p>
+            <p>之后我再也没有打开过它们。</p>
+            <p>以前可能会觉得这是失败，毕竟做出来的东西没人持续使用，似乎就失去了价值。</p>
+            <p>但现在我不这么看了。</p>
+            <p>有些需求只是某个时刻的需求，有些想法只需要被验证一次。它们的意义，可能就在交付的那一刻已经结算完毕。</p>
+            <p>不是每个念头都需要长成产品，也不是每个作品都必须拥有漫长的生命周期。</p>
+          </section>
+
+          <section class="observation">
+            <h3>03｜什么都能做，反而更难选择</h3>
+            <p>这是这一轮最直接的感受。</p>
+            <p>当实现的门槛不断降低，能做的事情越来越多，时间和注意力却没有因此变多。</p>
+            <p>以前，我们需要先考虑自己有没有能力做；现在，更应该先问自己：这件事真的值得做吗？</p>
+            <p>做一个东西的成本降低了，但选择做什么、放弃什么，以及愿意为它投入多少时间，依然需要自己承担。</p>
+            <p>AI 治好了拖延症，却也让意义匮乏的问题无处可藏。</p>
+            <p>以前死于工程，现在死于选择。</p>
+            <p>而这可能才是 AI 时代，真正需要重新学习的能力。</p>
+          </section>
+
+          <p class="essay-closing">持续把想法变成现实，也持续思考什么值得成为现实。</p>
+        </article>
       </div>
     </section>
 
@@ -88,7 +164,7 @@ const latestPosts = (await getCollection("writing", ({ data }) => !data.draft))
             <h2>时间线</h2>
             <p>按仓库建起来的那天排。</p>
           </div>
-          <span class="count">2026.08 — 12</span>
+          <span class="count">{firstMonth} — {lastMonth}</span>
         </div>
         <ol class="log-list">
           {
@@ -168,42 +244,5 @@ const latestPosts = (await getCollection("writing", ({ data }) => !data.draft))
         </section>
       )
     }
-
-    <section class="section" id="about">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <h2>关于这一轮</h2>
-            <p>一个人，七十来天，和十三个「做得到」。</p>
-          </div>
-          <span class="count">ABOUT</span>
-        </div>
-
-        <div class="about-grid">
-          <div class="about">
-            <p>我是 logic77lhl。2017 年注册的 GitHub，空了快九年，今年 8 月 26 日才放上第一个仓库——像一间开了九年的店，终于摆出第一件商品。</p>
-            <p>契机是 AI。以前想法会自己死掉，现在它们都能被做出来。十三个，七十来天，大多是一个 HTML 文件、一个 Python 脚本。</p>
-            <p>做出来之后才发现，工具能解决的比我想的少：有几个我自己每天都在用，有几个做完就再没打开过。做出来不等于解决了问题，这一点我以前不太信。</p>
-            <p>所以我不太敢说它们有用。比较确定的是：一个人，不懂设计、不会美工、只有一个下午，能把一件事推到「做出来」；再往后，推不推得动，不归工具管。</p>
-            <p>这一轮不是十三件作品，是十三次把「做得到」逼到「值得做」面前的实验。七十来天，我没攒出产品矩阵，只摸到一条边界：AI 能把我送到成品，剩下的路得自己走。</p>
-          </div>
-
-          <div class="principles">
-            <div class="principle">
-              <strong>工具管不了「想不想」</strong>
-              <span>背单词那个能提醒我打开，管不了我第四天不想背。工具负责启动，不负责续航。</span>
-            </div>
-            <div class="principle">
-              <strong>有些东西做完就够了</strong>
-              <span>有三个，交付那一刻就满足了，之后再没打开过。不是失败，是意义在交付那刻结算完了。它们像一次性烟花，亮过就算数。</span>
-            </div>
-            <div class="principle">
-              <strong>什么都能做，反而更难选</strong>
-              <span>门槛没了以后，判断值不值得，成了唯一的成本。AI 治好了拖延症，也顺手揭穿了意义匮乏症：以前死于工程，现在死于选择。</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 </Base>
